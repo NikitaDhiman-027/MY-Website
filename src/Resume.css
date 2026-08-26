@@ -1,0 +1,972 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #eaf1f5;
+    color: #243b43;
+}
+
+
+/* ================= PAGE ================= */
+
+.resume-page {
+    min-height: 100vh;
+    padding: 22px 0 60px;
+    background: #eaf1f5;
+}
+
+
+/* ================= ACTIONS ================= */
+
+.resume-actions {
+    width: 950px;
+    max-width: calc(100% - 30px);
+    margin: 0 auto 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.resume-actions a {
+    text-decoration: none;
+    color: #426b77;
+    font-size: 13px;
+}
+
+.resume-actions button {
+    border: 0;
+    background: #5d8d98;
+    color: white;
+
+    padding: 9px 17px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    cursor: pointer;
+}
+
+
+/* ================= MAIN ================= */
+
+.resume {
+    width: 950px;
+    max-width: calc(100% - 30px);
+
+    margin: auto;
+    padding: 18px;
+
+    background: #f9fcfd;
+
+    border-radius: 16px;
+
+    box-shadow:
+            0 12px 35px rgba(40, 65, 75, .12);
+}
+
+
+/* ================= HEADER ================= */
+
+.resume-header {
+    position: relative;
+
+    min-height: 275px;
+
+    padding: 35px 42px;
+
+    display: grid;
+
+    grid-template-columns: 210px 1fr;
+
+    gap: 35px;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background: #e4f1f6;
+}
+
+.resume-header::before {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    background: #c8def5;
+
+    left: -130px;
+    top: -160px;
+}
+
+.resume-header::after {
+    content: "• • • • •";
+
+    position: absolute;
+
+    right: 35px;
+    top: 20px;
+
+    letter-spacing: 7px;
+
+    font-size: 14px;
+
+    color: #5d93d1;
+}
+
+
+/* ================= PHOTO ================= */
+
+.profile-photo {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    justify-content: center;
+}
+
+.photo-circle {
+    width: 165px;
+    height: 165px;
+
+    border-radius: 50%;
+
+    background:
+            linear-gradient(
+                    145deg,
+                    #91bce9,
+                    #d9e9fa
+            );
+
+    border: 7px solid white;
+
+    box-shadow:
+            0 7px 20px rgba(54, 89, 120, .15);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 68px;
+
+    color: #365d80;
+}
+
+
+/* ================= HEADER CONTENT ================= */
+
+.header-main {
+    position: relative;
+    z-index: 3;
+}
+
+.hello {
+    margin: 0;
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    color: #60808a;
+}
+
+.header-main h1 {
+    margin: 2px 0 0;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 70px;
+
+    line-height: .95;
+
+    font-weight: 700;
+
+    color: #103f86;
+}
+
+.header-main h2 {
+    margin: 8px 0;
+
+    font-size: 20px;
+
+    color: #182f3a;
+}
+
+.header-line {
+    color: #3277c8;
+
+    font-size: 20px;
+
+    margin-bottom: 5px;
+}
+
+.intro {
+    max-width: 480px;
+
+    margin: 0;
+
+    font-size: 11px;
+
+    line-height: 1.6;
+
+    color: #4f6067;
+}
+
+
+/* ================= COLUMNS ================= */
+
+.resume-columns {
+    margin-top: 18px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 17px;
+
+    align-items: start;
+}
+
+
+/* ================= CARDS ================= */
+
+.info-card {
+    margin-bottom: 17px;
+
+    padding: 20px;
+
+    border-radius: 22px;
+
+    position: relative;
+}
+
+
+/* pastel cards */
+
+.about-card {
+    background: #f8dcd5;
+}
+
+.language-card {
+    background: #e7dcf1;
+}
+
+.experience-card {
+    background: #f7ecd2;
+}
+
+.training-card {
+    background: #f1dbe3;
+}
+
+.education-card {
+    background: #d8ebf5;
+}
+
+.skills-card {
+    background: #dcebd9;
+}
+
+.projects-card {
+    background: #dcecf3;
+}
+
+.contact-card {
+    background: #f6ded7;
+}
+
+
+/* ================= TITLE ================= */
+
+.card-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 15px;
+}
+
+.card-title h3 {
+    margin: 0;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 29px;
+
+    font-weight: 700;
+
+    color: #174d8d;
+}
+
+
+/* ================= ICON ================= */
+
+.card-icon {
+    width: 43px;
+    height: 43px;
+
+    flex-shrink: 0;
+
+    border-radius: 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 18px;
+
+    background: #4388d3;
+}
+
+
+/* ================= TEXT ================= */
+
+.info-card p {
+    font-size: 11px;
+
+    line-height: 1.6;
+
+    color: #43545a;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-card p {
+    margin: 0 0 9px;
+}
+
+
+/* ================= EDUCATION ================= */
+
+.education {
+    margin-bottom: 12px;
+
+    padding-left: 15px;
+
+    position: relative;
+}
+
+.education::before {
+    content: "•";
+
+    position: absolute;
+
+    left: 0;
+    top: -2px;
+
+    font-size: 18px;
+
+    color: #1857a1;
+}
+
+.education:last-child {
+    margin-bottom: 0;
+}
+
+.education-year {
+    font-size: 9px;
+
+    font-weight: 700;
+
+    color: #315f85;
+
+    margin-bottom: 3px;
+}
+
+.education h4 {
+    margin: 0 0 4px;
+
+    font-size: 13px;
+
+    color: #273e48;
+}
+
+.education p {
+    margin: 2px 0;
+
+    font-size: 10px;
+
+    line-height: 1.45;
+}
+
+.percentage {
+    display: inline-block;
+
+    margin-top: 4px;
+
+    padding: 4px 9px;
+
+    border-radius: 12px;
+
+    background: rgba(255,255,255,.65);
+
+    font-size: 9px;
+
+    color: #35647a;
+}
+
+
+/* ================= LANGUAGE ================= */
+
+.simple-list {
+    margin: 0;
+
+    padding-left: 18px;
+}
+
+.simple-list li {
+    margin: 7px 0;
+
+    font-size: 11px;
+
+    color: #4b5960;
+}
+
+
+/* ================= SKILLS ================= */
+
+.skills-list {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+}
+
+.skills-list span {
+    padding: 6px 10px;
+
+    border-radius: 15px;
+
+    background: rgba(255,255,255,.65);
+
+    color: #466044;
+
+    font-size: 9px;
+
+    font-weight: 500;
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience {
+    margin-bottom: 15px;
+
+    padding-bottom: 13px;
+
+    border-bottom: 1px dashed rgba(100,90,60,.25);
+}
+
+.experience:last-child {
+    margin-bottom: 0;
+
+    padding-bottom: 0;
+
+    border-bottom: 0;
+}
+
+.experience-head {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+.experience-head h4 {
+    margin: 0 0 2px;
+
+    font-size: 13px;
+
+    color: #283d42;
+}
+
+.experience-head strong {
+    font-family: "Caveat", cursive;
+
+    font-size: 17px;
+
+    color: #67785e;
+}
+
+.experience-head span {
+    flex-shrink: 0;
+
+    font-size: 8px;
+
+    line-height: 1.4;
+
+    color: #7c8274;
+}
+
+.experience ul {
+    margin: 7px 0 0;
+
+    padding-left: 16px;
+}
+
+.experience li {
+    margin: 3px 0;
+
+    font-size: 9.5px;
+
+    line-height: 1.5;
+
+    color: #59635e;
+}
+
+
+/* ================= PROJECTS ================= */
+
+.project {
+    margin-bottom: 10px;
+
+    padding: 11px 13px;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,.55);
+}
+
+.project:last-child {
+    margin-bottom: 0;
+}
+
+.project h4 {
+    margin: 0 0 2px;
+
+    font-size: 12px;
+
+    color: #244f65;
+}
+
+.project span {
+    font-size: 8.5px;
+
+    color: #6f6790;
+}
+
+.project p {
+    margin: 5px 0 0;
+
+    font-size: 9px;
+
+    line-height: 1.5;
+}
+
+
+/* ================= TRAINING ================= */
+
+.training-card h4 {
+    margin: 0 0 2px;
+
+    font-size: 13px;
+}
+
+.training-card strong {
+    font-family: "Caveat", cursive;
+
+    font-size: 18px;
+
+    color: #a86678;
+}
+
+.training-card p {
+    margin-top: 5px;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-info {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 7px 15px;
+}
+
+.contact-info p {
+    margin: 0;
+
+    font-size: 10px;
+}
+
+
+/* ================= FOOTER ================= */
+
+.resume-footer {
+    padding: 13px;
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    background: #dce9d8;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 17px;
+
+    color: #5f7257;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 750px) {
+
+    .resume {
+        padding: 12px;
+    }
+
+    .resume-header {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        padding: 25px 18px;
+    }
+
+    .profile-photo {
+        justify-content: center;
+    }
+
+    .header-main h1 {
+        font-size: 55px;
+    }
+
+    .intro {
+        margin: auto;
+    }
+
+    .resume-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-head {
+        flex-direction: column;
+    }
+}
+
+
+/* ================= PRINT ================= */
+
+@media print {
+
+    .resume-page {
+        padding: 0;
+        background: white;
+    }
+
+    .resume-actions {
+        display: none;
+    }
+
+    .resume {
+        width: 100%;
+        max-width: none;
+
+        box-shadow: none;
+
+        padding: 8px;
+    }
+    /* =========================================
+   FONT SIZE BOOST
+   ========================================= */
+
+    /* Card headings */
+    .card-title h3 {
+        font-size: 32px !important;
+        font-weight: 700;
+    }
+
+    /* Normal paragraph text */
+    .info-card p {
+        font-size: 13px !important;
+        line-height: 1.65;
+    }
+
+    /* About Me */
+    .about-card p {
+        font-size: 13px !important;
+        line-height: 1.7;
+    }
+
+    /* Education */
+    .education-year {
+        font-size: 11px !important;
+    }
+
+    .education h4 {
+        font-size: 15px !important;
+        font-weight: 700;
+    }
+
+    .education p {
+        font-size: 11px !important;
+    }
+
+    .percentage {
+        font-size: 10px !important;
+        padding: 5px 10px;
+    }
+
+    /* Languages */
+    .simple-list li {
+        font-size: 13px !important;
+        margin: 9px 0;
+    }
+
+    /* Skills */
+    .skills-list span {
+        font-size: 10.5px !important;
+        padding: 7px 11px;
+    }
+
+    /* Experience */
+    .experience-head h4 {
+        font-size: 15px !important;
+    }
+
+    .experience-head strong {
+        font-size: 18px !important;
+    }
+
+    .experience-head span {
+        font-size: 10px !important;
+    }
+
+    .experience li {
+        font-size: 11px !important;
+        line-height: 1.55;
+    }
+
+    /* Projects */
+    .project h4 {
+        font-size: 14px !important;
+    }
+
+    .project span {
+        font-size: 10px !important;
+    }
+
+    .project p {
+        font-size: 10.5px !important;
+        line-height: 1.55;
+    }
+
+    /* Training */
+    .training-card h4 {
+        font-size: 15px !important;
+    }
+
+    .training-card strong {
+        font-size: 19px !important;
+    }
+
+    .training-card p {
+        font-size: 11px !important;
+    }
+
+    /* Contact */
+    .contact-info p {
+        font-size: 11px !important;
+    }
+
+    /* Card icons slightly bigger */
+    .card-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    /* Give cards a little more breathing room */
+    .info-card {
+        padding: 22px;
+    }.profile-photo .photo-circle {
+         width: 175px;
+         height: 175px;
+         font-size: 72px;
+     }
+
+    .header-main h1 {
+        font-size: 76px !important;
+    }
+
+    .header-main h2 {
+        font-size: 21px !important;
+    }
+
+    .intro {
+        font-size: 12px !important;
+        line-height: 1.65;
+    }@media print {
+
+    @page {
+        size: A4 portrait;
+        margin: 6mm;
+    }
+
+    html,
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: white !important;
+    }
+
+    .resume-page {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: white !important;
+    }
+
+    .resume-actions {
+        display: none !important;
+    }
+
+    .resume {
+        width: 100% !important;
+        max-width: none !important;
+
+        margin: 0 !important;
+        padding: 5mm !important;
+
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+
+    .resume-header {
+        min-height: 48mm;
+        padding: 5mm 7mm;
+
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .photo-circle {
+        width: 34mm;
+        height: 34mm;
+    }
+
+    .header-main h1 {
+        font-size: 48px !important;
+    }
+
+    .header-main h2 {
+        font-size: 15px !important;
+    }
+
+    .intro {
+        font-size: 9px !important;
+    }
+
+    .resume-columns {
+        gap: 4mm !important;
+        margin-top: 4mm !important;
+    }
+
+    .info-card {
+        padding: 4mm !important;
+        margin-bottom: 4mm !important;
+
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .card-title h3 {
+        font-size: 22px !important;
+    }
+
+    .card-icon {
+        width: 11mm;
+        height: 11mm;
+    }
+
+    .info-card p {
+        font-size: 9px !important;
+        line-height: 1.45 !important;
+    }
+
+    .education h4 {
+        font-size: 11px !important;
+    }
+
+    .education p {
+        font-size: 8.5px !important;
+    }
+
+    .education-year {
+        font-size: 8px !important;
+    }
+
+    .simple-list li {
+        font-size: 9px !important;
+    }
+
+    .skills-list span {
+        font-size: 8px !important;
+        padding: 4px 7px !important;
+    }
+
+    .experience-head h4 {
+        font-size: 11px !important;
+    }
+
+    .experience-head strong {
+        font-size: 14px !important;
+    }
+
+    .experience li {
+        font-size: 8px !important;
+        line-height: 1.4 !important;
+    }
+
+    .project h4 {
+        font-size: 10px !important;
+    }
+
+    .project span {
+        font-size: 7.5px !important;
+    }
+
+    .project p {
+        font-size: 8px !important;
+    }
+
+    .training-card p {
+        font-size: 8px !important;
+    }
+
+    .contact-info p {
+        font-size: 8.5px !important;
+    }
+
+    .resume-footer {
+        font-size: 11px !important;
+    }
+}
+}
