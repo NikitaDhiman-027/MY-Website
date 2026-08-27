@@ -11,7 +11,7 @@ html {
 }
 
 body {
-  font-family: "DM Sans", sans-serif;
+  font-family: "Times New Roman", Times, serif;
   background: #F1F4EE;
   color: #173F46;
 }
@@ -91,7 +91,7 @@ button {
   display: grid;
   place-items: center;
 
-  font-family: "Playfair Display";
+  font-family: "Times New Roman", Times, serif;
   font-size: 25px;
 
   color: #174A58;
@@ -276,7 +276,7 @@ button {
 }
 
 .topbar h1 {
-  font-family: "Playfair Display";
+  font-family: "Times New Roman", Times, serif;
 
   font-size: 30px;
 }
@@ -369,7 +369,7 @@ button {
 }
 
 .hero h2 {
-  font-family: "Playfair Display";
+  font-family: "Times New Roman", Times, serif;
 
   font-size: clamp(40px, 5vw, 64px);
 
@@ -672,7 +672,7 @@ button {
 .section-heading h2,
 .skills-header h2,
 .education-heading h2 {
-  font-family: "Playfair Display";
+  font-family: "Times New Roman", Times, serif;
 
   font-size: 38px;
 
@@ -910,7 +910,7 @@ button {
 .about-experience h3 {
   margin: 0 0 6px;
 
-  font-family: "Playfair Display";
+  font-family: "Times New Roman", Times, serif;
 
   font-size: 21px;
 
@@ -1116,7 +1116,7 @@ button {
 
 .section-heading h2 {
   margin-top: 9px;
-  font-family: "Playfair Display";
+  font-family: "Times New Roman", Times, serif;
   font-size: 39px;
   line-height: 1.05;
   color: #174A58;
@@ -1229,7 +1229,7 @@ button {
 
 .experience-content h3 {
   margin: 0;
-  font-family: "Playfair Display";
+  font-family: "Times New Roman", Times, serif;
   font-size: 24px;
   line-height: 1.2;
   color: #174A58;
@@ -1354,42 +1354,89 @@ button {
 
 .heading-description {
   width: 260px;
-
   color: #49666A;
-
   font-size: 12px;
-
   line-height: 1.6;
 }
 
+
+/* ================= PROJECT GRID ================= */
+
 .projects-grid {
   display: grid;
-
-  grid-template-columns:
-    repeat(3, 1fr);
-
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 
+
+/* ================= PROJECT CARD ================= */
+
 .project-card {
   min-height: 310px;
-
   padding: 22px;
-
   border-radius: 24px;
-
   position: relative;
-
   overflow: hidden;
-
-  transition: 0.3s;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
 }
 
 .project-card:hover {
-  transform:
-    translateY(-7px)
-    rotate(-1deg);
+  transform: translateY(-7px) rotate(-1deg);
+  box-shadow: 0 18px 35px rgba(23, 74, 88, 0.10);
 }
+
+
+/* =====================================================
+   PROJECTS — AESTHETIC CARDS
+===================================================== */
+
+.heading-description {
+  width: 260px;
+  color: #49666A;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* ================= GRID ================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+
+/* ================= CARD ================= */
+
+.project-card {
+  min-height: 310px;
+  padding: 22px;
+  border-radius: 24px;
+
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  box-sizing: border-box;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px) rotate(-1deg);
+
+  box-shadow:
+    0 18px 35px rgba(23, 74, 88, 0.12);
+}
+
+
+/* ================= COLORS ================= */
 
 .project-0 {
   background: #C5E9EB;
@@ -1403,86 +1450,267 @@ button {
   background: #ECECA9;
 }
 
+.project-3 {
+  background: #F3D8C7;
+}
+
+.project-4 {
+  background: #D9D1E9;
+}
+
+
+/* ================= TOP ================= */
+
 .project-top {
   display: flex;
-
   justify-content: space-between;
-
   align-items: center;
+
+  gap: 10px;
 }
 
 .project-top span {
   font-size: 9px;
-
   font-weight: 700;
 
   letter-spacing: 1px;
+  text-transform: uppercase;
 
   opacity: 0.65;
 }
 
+
+/* ================= THREE DOT BUTTON ================= */
+
 .project-top button {
-  border: 0;
-
-  background: rgba(255, 255, 255, 0.6);
-
   width: 32px;
   height: 32px;
 
+  min-width: 32px;
+
+  border: none;
   border-radius: 50%;
 
+  background: rgba(255, 255, 255, 0.65);
+
+  color: #174A58;
+
+  font-size: 14px;
+  font-weight: 700;
+
   cursor: pointer;
+
+  display: grid;
+  place-items: center;
+
+  transition: 0.25s ease;
 }
+
+.project-top button:hover {
+  background: rgba(255, 255, 255, 0.95);
+  transform: scale(1.08);
+}
+
+
+/* ================= ICON BOX ================= */
 
 .project-icon {
   width: 80px;
   height: 80px;
 
-  margin: 35px auto 25px;
+  margin: 34px auto 24px;
 
   border-radius: 24px;
 
-  background: rgba(255, 255, 255, 0.65);
+  background: rgba(255, 255, 255, 0.68);
 
   display: grid;
-
   place-items: center;
-
-  font-size: 38px;
 
   box-shadow:
     0 10px 20px rgba(23, 74, 88, 0.08);
+
+  overflow: hidden;
+
+  transition: 0.3s ease;
 }
+
+.project-card:hover .project-icon {
+  transform: scale(1.06) rotate(2deg);
+}
+
+
+/* ================= SAKHI LOGO ================= */
+
+.project-icon img {
+  width: 70px;
+  height: 70px;
+
+  object-fit: contain;
+
+  border-radius: 18px;
+}
+
+
+/* Normal emoji icons */
+
+.project-icon span {
+  font-size: 38px;
+  line-height: 1;
+}
+
+
+/* ================= TITLE ================= */
 
 .project-card h3 {
-  font-family: "Playfair Display";
+  margin: 0;
+
+  font-family: "Times New Roman", Times, serif;
 
   font-size: 25px;
+  line-height: 1.15;
+
+  color: #174A58;
 }
 
-.project-card p {
+
+/* SAKHI long title */
+
+.project-0 h3 {
+  font-size: 22px;
+}
+
+
+/* ================= TYPE ================= */
+
+.project-card > p {
+  margin: 7px 0 0;
+
   font-size: 10px;
+  line-height: 1.5;
 
-  margin-top: 7px;
+  color: #174A58;
 
-  opacity: 0.65;
+  opacity: 0.68;
 }
+
+
+/* ================= DASHED LINE ================= */
 
 .project-line {
   width: 100%;
 
   border-top:
-    1px dashed rgba(23, 74, 88, 0.20);
+    1px dashed rgba(23, 74, 88, 0.22);
 
-  margin: 20px 0 12px;
+  margin: 18px 0 11px;
 }
+
+
+/* ================= TECH ================= */
+
+.project-card .project-tech {
+  margin: 0;
+
+  font-size: 10px;
+  line-height: 1.5;
+
+  color: #174A58;
+
+  opacity: 0.8;
+}
+
+
+/* ================= VIEW PROJECT ================= */
 
 .view-project {
-  font-size: 10px;
+  margin-top: auto;
+  padding-top: 16px;
 
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 10px;
   font-weight: 700;
+
+  color: #174A58;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
 }
 
+.view-project span {
+  font-size: 18px;
+  line-height: 10px;
+
+  transition: 0.25s ease;
+}
+
+.view-project:hover {
+  transform: translateX(4px);
+}
+
+.view-project:hover span {
+  transform: translateX(4px);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .heading-description {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .project-card {
+    min-height: 300px;
+    padding: 20px;
+  }
+
+  .project-icon {
+    width: 75px;
+    height: 75px;
+    margin: 30px auto 22px;
+  }
+
+  .project-icon img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .project-card h3 {
+    font-size: 23px;
+  }
+
+  .project-0 h3 {
+    font-size: 21px;
+  }
+
+}
 /* =====================================================
    SKILLS
 ===================================================== */
@@ -1548,185 +1776,660 @@ button {
    EDUCATION
 ===================================================== */
 
+.education {
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+/* ================= HEADING ================= */
+
+.education-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.education-heading > span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #49666A;
+}
+
+.education-heading h2 {
+  margin-top: 7px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 34px;
+  line-height: 1.1;
+  color: #174A58;
+}
+
+.education-heading h2 span {
+  font-style: italic;
+}
+
+
+/* ================= GRID ================= */
+
 .education-grid {
   display: grid;
 
-  grid-template-columns:
-    1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
 
   gap: 16px;
 
   margin-top: 25px;
 }
 
+
+/* ================= CARD ================= */
+
 .education-card {
-  background: #FFFEF7;
+  min-height: 245px;
 
-  border-radius: 24px;
+  padding: 24px;
 
-  padding: 25px;
+  border-radius: 26px;
 
   position: relative;
 
+  overflow: hidden;
+
+  background: #FFFEF7;
+
   box-shadow:
     0 8px 25px rgba(23, 74, 88, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  box-sizing: border-box;
 }
+
+.education-card:hover {
+  transform:
+    translateY(-6px)
+    rotate(-1deg);
+
+  box-shadow:
+    0 16px 32px rgba(23, 74, 88, 0.12);
+}
+
+
+/* ================= PASTEL CARDS ================= */
+
+.education-card:nth-child(1) {
+  background: #C5E9EB;
+}
+
+.education-card:nth-child(2) {
+  background: #DCEBB4;
+}
+
+.education-card:nth-child(3) {
+  background: #ECECA9;
+}
+
+.education-card:nth-child(4) {
+  background: #F3D8C7;
+}
+
+.education-card:nth-child(5) {
+  background: #D9D1E9;
+}
+
+
+/* ================= YEAR BADGE ================= */
 
 .edu-year {
   position: absolute;
 
-  right: 20px;
-  top: 20px;
+  right: 18px;
+  top: 18px;
 
-  background: #DCEBB4;
+  background: rgba(255, 255, 255, 0.65);
 
-  padding: 7px 10px;
+  padding: 7px 11px;
 
   border-radius: 12px;
 
   font-size: 9px;
 
   font-weight: 700;
+
+  color: #174A58;
+
+  letter-spacing: 0.4px;
 }
+
+
+/* ================= ICON ================= */
 
 .edu-icon {
-  font-size: 35px;
+  width: 58px;
+  height: 58px;
 
-  margin-bottom: 18px;
+  margin-bottom: 22px;
+
+  border-radius: 19px;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  display: grid;
+
+  place-items: center;
+
+  font-size: 28px;
+
+  box-shadow:
+    0 7px 15px rgba(23, 74, 88, 0.06);
+
+  transition: 0.3s ease;
 }
+
+.education-card:hover .edu-icon {
+  transform:
+    scale(1.08)
+    rotate(4deg);
+}
+
+
+/* ================= TITLE ================= */
 
 .education-card h3 {
-  font-family: "Playfair Display";
+  margin: 0;
+
+  font-family:
+    "Playfair Display",
+    serif;
 
   font-size: 25px;
+
+  line-height: 1.15;
+
+  color: #174A58;
 }
+
+
+/* ================= SUBTITLE ================= */
 
 .education-card h4 {
-  margin-top: 7px;
+  margin-top: 8px;
+
+  font-size: 12px;
+
+  line-height: 1.45;
+
+  font-weight: 700;
 
   color: #548000;
-
-  font-size: 13px;
 }
+
+
+/* ================= DESCRIPTION ================= */
 
 .education-card p {
-  margin-top: 4px;
+  margin-top: 6px;
 
-  font-size: 11px;
+  font-size: 10px;
 
-  opacity: 0.6;
+  line-height: 1.5;
+
+  color: #174A58;
+
+  opacity: 0.65;
 }
+
+
+/* ================= BOTTOM HIGHLIGHT ================= */
 
 .education-card strong {
   display: inline-block;
 
-  margin-top: 18px;
+  margin-top: 17px;
 
-  font-size: 18px;
+  padding: 7px 11px;
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  color: #174A58;
+
+  font-size: 10px;
+
+  font-weight: 700;
 }
 
+
 /* =====================================================
-   CONTACT
+   DAIRY TECHNOLOGY — SPECIAL CARD
+===================================================== */
+
+.education-card:first-child h3 {
+  font-size: 22px;
+}
+
+.education-card:first-child .edu-icon {
+  font-size: 27px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .education-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .education-heading {
+    display: block;
+  }
+
+  .education-heading h2 {
+    font-size: 29px;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .education-card {
+    min-height: 230px;
+    padding: 21px;
+  }
+
+  .education-card h3 {
+    font-size: 23px;
+  }
+
+  .education-card:first-child h3 {
+    font-size: 21px;
+  }
+
+}
+/* =====================================================
+   CONTACT — CUTE PORTFOLIO END CARD
 ===================================================== */
 
 .contact {
-  min-height: 390px;
+  min-height: 300px;
+
+  margin-top: 28px;
+  padding: 38px 45px 30px;
+
+  position: relative;
+  overflow: hidden;
 
   border-radius: 30px;
 
   background:
     linear-gradient(
       135deg,
-      #54C0CC,
-      #DCDC64
+      #C5E9EB 0%,
+      #B9DDD1 48%,
+      #DCEB8A 100%
     );
 
   text-align: center;
 
-  padding: 55px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 
-  position: relative;
-
-  overflow: hidden;
+  box-shadow:
+    0 12px 30px rgba(23, 74, 88, 0.08);
 }
 
-.contact-star {
-  font-size: 45px;
+
+/* ================= SOFT DECORATIVE BLOBS ================= */
+
+.contact::before {
+  content: "";
 
   position: absolute;
 
-  top: 20px;
-  right: 80px;
+  width: 210px;
+  height: 210px;
 
-  transform: rotate(15deg);
+  left: -80px;
+  bottom: -110px;
+
+  border-radius: 50%;
+
+  background: #9ED7CF;
+
+  opacity: 0.45;
 }
 
+.contact::after {
+  content: "♡";
+
+  position: absolute;
+
+  width: 40px;
+  height: 40px;
+
+  right: 28px;
+  bottom: 24px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.42);
+
+  display: grid;
+  place-items: center;
+
+  color: #174A58;
+
+  font-size: 20px;
+
+  transform: rotate(8deg);
+}
+
+
+/* ================= TOP TAPE ================= */
+
+.contact > span::before {
+  content: "";
+
+  position: absolute;
+
+  width: 105px;
+  height: 21px;
+
+  top: -30px;
+  left: 50%;
+
+  transform:
+    translateX(-50%)
+    rotate(-2deg);
+
+  background: rgba(255, 248, 220, 0.62);
+
+  border-radius: 4px;
+}
+
+
+/* ================= LABEL ================= */
+
+.contact > span {
+  position: relative;
+  z-index: 3;
+
+  margin-bottom: 8px;
+
+  padding: 6px 13px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.46);
+
+  color: #49666A;
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.7px;
+}
+
+
+/* ================= HEADING ================= */
+
 .contact h2 {
-  font-family: "Playfair Display";
+  position: relative;
+  z-index: 3;
 
-  font-size: 48px;
+  margin: 4px 0 11px;
 
-  line-height: 1;
+  font-family:
+    "Playfair Display",
+    serif;
 
-  margin: 15px 0;
+  font-size: 43px;
+
+  line-height: 0.98;
+
+  letter-spacing: -0.8px;
+
+  color: #174A58;
 }
 
 .contact h2 strong {
   color: #174A58;
+  font-style: italic;
 }
+
+
+/* ================= DESCRIPTION ================= */
 
 .contact p {
-  font-size: 12px;
+  position: relative;
+  z-index: 3;
 
-  color: #355B60;
+  max-width: 410px;
 
-  margin-bottom: 25px;
+  margin: 0 0 17px;
+
+  color: #49666A;
+
+  font-size: 10px;
+
+  line-height: 1.5;
 }
 
-.email-button {
-  display: inline-block;
 
-  padding: 14px 25px;
+/* ================= EMAIL BUTTON ================= */
+
+.email-button {
+  position: relative;
+  z-index: 4;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 21px;
+
+  border-radius: 14px;
 
   background: #174A58;
 
   color: white;
 
-  border-radius: 15px;
+  text-decoration: none;
+
+  font-size: 10px;
 
   font-weight: 700;
 
-  font-size: 12px;
-
   box-shadow:
-    0 10px 20px rgba(23, 74, 88, 0.22);
+    0 8px 18px rgba(23, 74, 88, 0.18);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
+.email-button:hover {
+  transform:
+    translateY(-3px)
+    rotate(-1deg);
+
+  box-shadow:
+    0 12px 22px rgba(23, 74, 88, 0.22);
+}
+
+
+/* ================= SOCIALS ================= */
+
 .socials {
-  margin-top: 35px;
+  position: relative;
+  z-index: 4;
 
   display: flex;
 
+  align-items: center;
   justify-content: center;
 
-  gap: 25px;
+  gap: 8px;
 
-  font-size: 11px;
-
-  font-weight: 700;
+  margin-top: 16px;
 }
 
+.socials a {
+  padding: 6px 12px;
+
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  color: #174A58;
+
+  text-decoration: none;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  transition: all 0.25s ease;
+}
+
+.socials a:hover {
+  background: rgba(255, 255, 255, 0.82);
+
+  transform:
+    translateY(-3px)
+    rotate(1deg);
+}
+
+
+/* ================= FLOATING STAR ================= */
+
+.contact-star {
+  position: absolute;
+
+  z-index: 5;
+
+  top: 24px;
+  right: 34px;
+
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.40);
+
+  color: #174A58;
+
+  font-size: 19px;
+
+  transform: rotate(12deg);
+}
+
+
+/* little heart beside the star */
+
+.contact-star::after {
+  content: "✦";
+
+  position: absolute;
+
+  left: -31px;
+  top: 45px;
+
+  color: #7EAD00;
+
+  font-size: 13px;
+
+  transform: rotate(-10deg);
+}
+
+
+/* =====================================================
+   CONTACT MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .contact {
+    min-height: 310px;
+
+    margin-top: 22px;
+
+    padding: 35px 18px 28px;
+
+    border-radius: 24px;
+  }
+
+  .contact h2 {
+    font-size: 34px;
+  }
+
+  .contact p {
+    max-width: 290px;
+    font-size: 9px;
+  }
+
+  .contact-star {
+    top: 18px;
+    right: 20px;
+
+    width: 32px;
+    height: 32px;
+
+    font-size: 16px;
+  }
+
+  .socials {
+    gap: 6px;
+  }
+
+  .socials a {
+    padding: 6px 9px;
+  }
+
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
 footer {
-  padding: 25px 5px;
+  padding: 18px 5px 8px;
 
   display: flex;
 
   justify-content: space-between;
 
-  font-size: 10px;
+  font-size: 9px;
 
   color: #648083;
 }
+
 
 /* =====================================================
    DECORATIONS
@@ -1771,6 +2474,7 @@ footer {
   pointer-events: none;
 }
 
+
 /* =====================================================
    TABLET
 ===================================================== */
@@ -1788,6 +2492,53 @@ footer {
 
     width: 220px;
   }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .contact {
+    min-height: 320px;
+
+    padding: 38px 18px 28px;
+
+    border-radius: 24px;
+  }
+
+  .contact h2 {
+    font-size: 34px;
+  }
+
+  .contact p {
+    max-width: 300px;
+
+    font-size: 9px;
+  }
+
+  .contact-star {
+    top: 20px;
+    right: 25px;
+
+    font-size: 27px;
+  }
+
+  .socials {
+    gap: 6px;
+  }
+
+  .socials a {
+    padding: 6px 9px;
+  }
+
+  footer {
+    font-size: 8px;
+  }
+
 
   .main {
     width: calc(100% - 250px);
@@ -2091,4 +2842,409 @@ footer {
 
     gap: 8px;
   }
+}
+/* =====================================================
+   CONTACT MESSAGE BOX
+===================================================== */
+
+.contact-form {
+  width: min(430px, 100%);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+
+  position: relative;
+  z-index: 4;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid rgba(23, 74, 88, 0.10);
+
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  color: #174A58;
+
+  border-radius: 14px;
+
+  padding: 11px 14px;
+
+  font-family: inherit;
+
+  font-size: 10px;
+
+  transition: 0.25s ease;
+}
+
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #49666A;
+
+  opacity: 0.65;
+}
+
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: rgba(255, 255, 255, 0.82);
+
+  border-color: rgba(23, 74, 88, 0.25);
+
+  box-shadow:
+    0 5px 15px rgba(23, 74, 88, 0.07);
+}
+
+
+.contact-form textarea {
+  resize: vertical;
+
+  min-height: 85px;
+}
+
+
+/* ================= WHATSAPP BUTTON ================= */
+
+.whatsapp-button {
+  margin-top: 3px;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 14px;
+
+  background: #174A58;
+
+  color: white;
+
+  font-family: inherit;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 18px rgba(23, 74, 88, 0.18);
+
+  transition: 0.25s ease;
+}
+
+
+.whatsapp-button:hover {
+  transform:
+    translateY(-3px)
+    rotate(-1deg);
+
+  box-shadow:
+    0 12px 22px rgba(23, 74, 88, 0.22);
+}
+/* =====================================================
+   CONTACT PARALLEL LAYOUT
+===================================================== */
+
+.contact {
+  min-height: 300px;
+
+  padding: 32px 42px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 0.85fr;
+
+  align-items: center;
+
+  gap: 36px;
+}
+
+
+/* ================= LEFT ================= */
+
+.contact-content {
+  position: relative;
+  z-index: 3;
+
+  text-align: left;
+}
+
+.contact-content > span {
+  display: inline-block;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.48);
+
+  color: #49666A;
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.6px;
+}
+
+
+.contact-content h2 {
+  margin: 12px 0;
+
+  font-family: "Times New Roman", Times, serif;
+
+  font-size: 43px;
+
+  line-height: 0.98;
+
+  color: #174A58;
+}
+
+.contact-content h2 strong {
+  color: #174A58;
+
+  font-style: italic;
+}
+
+
+.contact-content p {
+  max-width: 390px;
+
+  margin: 0 0 18px;
+
+  font-size: 10px;
+
+  line-height: 1.5;
+
+  color: #49666A;
+}
+
+
+/* ================= SOCIALS ================= */
+
+.socials {
+  display: flex;
+
+  gap: 8px;
+
+  margin-top: 10px;
+}
+
+.socials a {
+  padding: 7px 11px;
+
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.48);
+
+  color: #174A58;
+
+  text-decoration: none;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  transition: 0.25s ease;
+}
+
+.socials a:hover {
+  background: rgba(255, 255, 255, 0.85);
+
+  transform: translateY(-3px);
+}
+
+
+/* ================= MESSAGE BOX ================= */
+
+.contact-form {
+  position: relative;
+
+  z-index: 4;
+
+  width: 100%;
+
+  padding: 17px;
+
+  box-sizing: border-box;
+
+  border-radius: 22px;
+
+  background: rgba(255, 254, 247, 0.65);
+
+  border: 1px solid rgba(255, 255, 255, 0.5);
+
+  box-shadow:
+    0 10px 25px rgba(23, 74, 88, 0.08);
+}
+
+
+.form-note {
+  margin-bottom: 11px;
+
+  color: #174A58;
+
+  font-family: "Times New Roman", Times, serif;
+
+  font-size: 15px;
+
+  font-style: italic;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid rgba(23, 74, 88, 0.08);
+
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  color: #174A58;
+
+  border-radius: 12px;
+
+  padding: 10px 12px;
+
+  margin-bottom: 8px;
+
+  font-family: inherit;
+
+  font-size: 9px;
+}
+
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #49666A;
+
+  opacity: 0.65;
+}
+
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: #fff;
+
+  border-color: rgba(23, 74, 88, 0.20);
+}
+
+
+.contact-form textarea {
+  resize: none;
+
+  min-height: 65px;
+}
+
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp-button {
+  width: 100%;
+
+  border: none;
+
+  padding: 11px;
+
+  border-radius: 12px;
+
+  background: #174A58;
+
+  color: white;
+
+  font-family: inherit;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+
+  box-shadow:
+    0 7px 15px rgba(23, 74, 88, 0.18);
+}
+
+.whatsapp-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 20px rgba(23, 74, 88, 0.22);
+}
+
+
+/* ================= STAR ================= */
+
+.contact-star {
+  position: absolute;
+
+  top: 25px;
+  right: 32px;
+
+  z-index: 5;
+
+  font-size: 28px;
+
+  color: #174A58;
+
+  transform: rotate(12deg);
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .contact {
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+
+    padding: 35px 22px;
+
+    min-height: auto;
+  }
+
+
+  .contact-content {
+    text-align: center;
+  }
+
+
+  .contact-content h2 {
+    font-size: 35px;
+  }
+
+
+  .contact-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+
+  .socials {
+    justify-content: center;
+  }
+
+
+  .contact-form {
+    transform: rotate(0);
+  }
+
 }
